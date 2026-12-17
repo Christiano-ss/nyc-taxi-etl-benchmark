@@ -1,0 +1,1 @@
+File konfigurasi Python bersama agar seluruh anggota tim memakai pengaturan yang seragam. Berisi fungsi get_spark_session() (alokasi memori driver, shuffle partitions, kompresi Snappy) dan variabel path lokasi data (raw, output CSV, output Parquet, dan log benchmark).
