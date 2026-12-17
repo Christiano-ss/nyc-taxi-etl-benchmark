@@ -225,5 +225,12 @@ __marimo__/
 data/raw/*
 *.csv
 *.parquet
+
+# Kecualikan file hasil log benchmark & data sample kecil
 !results/logs/*.csv
 !data/sample/*.csv
+
+# Cache Python & Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
