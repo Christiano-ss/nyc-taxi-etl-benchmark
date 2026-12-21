@@ -1,0 +1,4 @@
+Metrik,CSV (Raw),Parquet (Partitioned),Lebih Hemat/Cepat (%)
+Ukuran Disk (GB),6.89,1.08,84.33
+Full Read Time (detik),120.98,45.18,62.65
+Query Aggregation Time (detik),176.01,25.79,85.35
