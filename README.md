@@ -1,24 +1,35 @@
-# Pembangunan Batch ETL Pipeline Menggunakan PySpark dan Benchmarking Performa Format Penyimpanan (CSV vs. Parquet) pada Dataset NYC Taxi Trip (> 5 GB)
+# NYC Taxi ETL & Benchmark (PySpark)
 
-**Kategori Proyek:** Kategori A — *Batch ETL & Parquet Benchmark* (Data Engineering & Pipeline Benchmarking)
+Proyek ini membangun *pipeline* ETL (*Extract, Transform, Load*) berbasis **PySpark** untuk mengolah dataset NYC Taxi berskala besar (**6,89 GB / 47.248.845 baris**), melakukan partisi data ke format **Parquet**, serta membandingkan performa penyimpanan dan kecepatan kueri antara **CSV (Raw)** dan **Parquet (Partitioned)**.
 
-## 👥 Anggota Kelompok
+---
+
+## 👥 Tim Pengembang
+
 | No | Nama | NIM | Peran |
-|----|------|-----|-------|
-| 1 | [CHRISTIANO SAMUEL SAPAN] | [241011063] | Lead Data Engineer & GitHub Maintainer (Ketua) |
-| 2 | [ARYA AHMAD] | [241011087] | [Data Ingestion & Schema Engineer] |
-| 3 | [ABRAR BASRI] | [241011048] | [ETL & Partitoning Engineer] |
-| 4 | [MUHAMMAD ALIF AL FATHIR] | [241011075] | [Benchmarking & Visualization Analyst] |
+| :-: | :--- | :---: | :--- |
+| 1 | **Christiano Samuel Sapan** | 241011063 | Lead Data Engineer & GitHub Maintainer (Ketua) |
+| 2 | **Arya Ahmad** | 241011087 | Data Ingestion & Schema Engineer |
+| 3 | **Abrar Basri** | 241011048 | ETL & Partitioning Engineer |
+| 4 | **Muhammad Alif Al Fathir** | 241011075 | Benchmarking & Visualization Analyst |
 
-## 📌 Deskripsi Proyek
-Proyek ini bertujuan membangun alur *Batch ETL (Extract, Transform, Load)* berbasis **Apache PySpark** untuk mengolah dataset **NYC Taxi Trip** berukuran lebih dari 5 GB, serta melakukan *benchmarking* performa antara format penyimpanan **CSV** (row-based) dan **Parquet** (columnar, kompresi Snappy).
+---
 
-### Metrik Benchmarking
-1. **Waktu Eksekusi (Execution Time):** *Write time*, *full read time*, serta *query aggregation time*.
-2. **Efisiensi Penyimpanan (Storage Efficiency):** Ukuran total file output di disk serta rasio kompresi (CSV vs. Parquet).
+## 📁 Struktur Repositori
 
-## ⚙️ Cara Menjalankan Proyek
-1. Clone repositori:
-   ```bash
-   git clone [https://github.com/Christiano-ss/nyc-taxi-etl-benchmark.git](https://github.com/Christiano-ss/nyc-taxi-etl-benchmark.git)
-   cd nyc-taxi-etl-benchmark
+```text
+nyc-taxi-etl-benchmark/
+├── data/                        # Referensi struktur data
+├── docs/
+│   └── draf_laporan_akhir.md    # Draf laporan akhir proyek
+├── notebooks/
+│   ├── 00_setup_env.ipynb       # Inisialisasi environment PySpark & Google Drive
+│   ├── 01_ingestion_schema.ipynb# Data ingestion, dynamic path, & explicit StructType schema
+│   ├── 02_etl_partitioning.ipynb# Pembersihan data & penyimpanan Parquet terpartisi
+│   └── 03_benchmarking_viz.ipynb# Pengujian performa CSV vs Parquet & visualisasi
+├── results/
+│   ├── benchmark_comparison.png # Grafik perbandingan performa
+│   └── benchmark_summary.csv    # Ringkasan metrik benchmark
+├── src/                         # Script pendukung (jika ada)
+├── .gitignore
+└── README.md
