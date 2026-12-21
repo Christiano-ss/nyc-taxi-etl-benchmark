@@ -41,7 +41,7 @@ Proyek ini bertujuan untuk membangun *pipeline* ETL (*Extract, Transform, Load*)
 
 4. **Benchmarking & Visualization (`notebooks/03_benchmarking_viz.ipynb`)**
    * Membandingkan performa **CSV (Raw)** dan **Parquet (Partitioned)** berdasarkan tiga metrik utama: ukuran disk, waktu baca penuh (*Full Read Time*), dan waktu kueri agregasi (*Query Aggregation Time*).
-   * Menyimpan ringkasan metrik ke `results/benchmark_summary.csv` dan grafik perbandingan ke `results/benchmark_comparison.png`.
+   * Menyimpan ringkasan metrik ke `results/logs/benchmark_summary.csv` dan grafik perbandingan ke `results/figures/benchmark_comparison.png`.
 
 ---
 
@@ -53,7 +53,7 @@ Proyek ini bertujuan untuk membangun *pipeline* ETL (*Extract, Transform, Load*)
 | **Full Read Time (detik)** | 120,98 | 45,18 | **62,65%** (~2,68x lebih cepat) |
 | **Query Aggregation Time (detik)** | 176,01 | 25,79 | **85,35%** (~6,82x lebih cepat) |
 
-![Grafik Perbandingan Benchmark CSV vs Parquet](../results/benchmark_comparison.png)
+![Grafik Perbandingan Benchmark CSV vs Parquet](../results/figures/benchmark_comparison.png)
 
 ### Analisis Singkat
 * **Efisiensi Penyimpanan:** Format Parquet memangkas penggunaan ruang penyimpanan sebesar **5,81 GB (84,33%)** berkat kompresi dan struktur penyimpanan kolumnar.
